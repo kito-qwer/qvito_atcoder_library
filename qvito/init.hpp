@@ -1,4 +1,7 @@
 #pragma once
+/*
+https://github.com/kito-qwer/qvito_atcoder_library/tree/main/qvito
+ */
 #include <bits/stdc++.h>
 
 using namespace std;
