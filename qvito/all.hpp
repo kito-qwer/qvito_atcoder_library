@@ -1,0 +1,9 @@
+#pragma once
+#include <qvito/binary_exp.hpp>
+#include <qvito/graph.hpp>
+#include <qvito/init.hpp>
+#include <qvito/ncr.hpp>
+#include <qvito/ncrm998.hpp>
+#include <qvito/segment_tree.hpp>
+#include <qvito/trie.hpp>
+#include <qvito/union_find.hpp>
